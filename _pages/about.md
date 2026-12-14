@@ -7,20 +7,19 @@ subtitle: Dr. rer. nat., M. Sc., Postdoctoral Researcher at <a href='https://cis
 profile:
   align: right
   image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
+  image_circular: false
   more_info: >
     <p><a href="https://github.com/gerritgr"><i class="fab fa-github"></i> GitHub</a></p> <br>
     <p><a href="https://scholar.google.de/citations?user=e27EmFsAAAAJ&hl=de"><i class="fa-brands fa-google-scholar"></i> Google Scholar</a></p> <br>
     <p><a href="https://www.researchgate.net/profile/Gerrit-Grossmann"><i class="fa-brands fa-researchgate"></i> ResearchGate</a></p> <br>
     <p><a href="https://www.linkedin.com/in/gerrit-gro%C3%9Fmann/"><i class="fa-brands fa-linkedin-in"></i> Linkedin</a></p> <br>
     <p><a href="https://twitter.com/GroGerrit"><i class="fa-brands fa-x-twitter"></i> Twitter/X</a></p>  <br>
-    <p><a href="https://medium.com/@gerritgr"><i class="fa-brands fa-medium"></i> Medium</a></p> 
+    <p><a href="https://medium.com/@gerritgr"><i class="fa-brands fa-medium"></i> Medium</a></p>
 
-
-news: false  # includes a list of news items
-latest_posts: false  # includes a list of the newest posts
-selected_papers: false # includes a list of papers marked as "selected={true}"
-social: false  # includes social icons at the bottom of the page
+news: false
+latest_posts: false
+selected_papers: false
+social: false
 ---
 <script src="https://kit.fontawesome.com/568534ed70.js" crossorigin="anonymous"></script>
 
@@ -32,25 +31,26 @@ I am also a member of the [Machine Learning & Global Health Network (MLGH)](http
 **Research Interests:** <br>
 🤖💡 My research revolves around the question: How can we integrate the distinct realms of __discrete structures__, such as (causal) graphs and (complex) networks, with the __continuous nature__ of evolution, diffusion, flow, and learning?
 
-🎲🕸️ I am developing methods to study how substrates such as networks shape **collective emergent phenomen**, how hidden networks can be reconstructed from data, and how causal structure can be exploited for learning.
+🎲🕸️ I am developing methods to study how substrates such as networks shape **collective emergent phenomena**, how hidden networks can be reconstructed from data, and how causal structure can be exploited for learning.
 
 🧪🧠 Additionally, in collaboration with the [HIPS](https://www.helmholtz-hips.de/en/) and the [Neuro-explicit Drug Discovery (NEDD)](https://nextaid.cs.uni-saarland.de/), I work on **geometric and relational deep learning** for biochemical data. My research includes **probabilistic flows** on graphs for generative modeling, **neuro-symbolic** guidance of diffusion models, graph representation learning for biological data across scales, and multi-agent LLM systems for scientific discovery.
 
 🌱🤝 Beyond my research, I co-organize the <span style="color:#2798ba;">★</span> [STAR: Space × Time × Causality Reading Group](https://spacetimecausality.github.io/) and serve as a mentor at <span style="color:#e67e22;">✦</span> <a href="https://ai-grid.org" target="_blank" rel="noopener"><strong>AI Grid</strong></a>.
 
-
-**Overview:** 
+**Overview:**
 - <i class="fa-solid fa-seedling"></i> [Short CV](#short-cv)
-- <i class="fa-solid fa-school"></i> [Teaching](#teaching) 
-- <i class="fa-brands fa-medium"></i> [Opinion Pieces and Tutorials](#blog) 
-- <i class="fa-solid fa-building-columns"></i> [Co-Supervised Students](#students) 
-- <i class="fa-solid fa-user-graduate"></i> [Theses](#theses)   
-- <i class="fa-solid fa-book"></i> [Publications (Selected)](#publications-selected)  
-- <i class="fa-solid fa-book"></i> [Publications (All)](#publications-all)  
+- <i class="fa-solid fa-school"></i> [Teaching](#teaching)
+- <i class="fa-solid fa-microphone-lines"></i> [Talks and Tutorials](#talks)
+- <i class="fa-solid fa-newspaper"></i> [Public Writing](#writing)
+- <i class="fa-solid fa-building-columns"></i> [Co-Supervised Students](#students)
+- <i class="fa-solid fa-user-graduate"></i> [Theses](#theses)
+- <i class="fa-solid fa-book"></i> [Publications (Selected)](#publications-selected)
+- <i class="fa-solid fa-book"></i> [Publications (All)](#publications-all)
 
 <br>
 <a id="short-cv"></a>
 <br>
+
 # <i class="fa-solid fa-seedling"></i> Short CV
 
 <div style="display: flex; flex-direction: column;">
@@ -96,19 +96,19 @@ I am also a member of the [Machine Learning & Global Health Network (MLGH)](http
     </div>
 </div>
 
-
 <a id="teaching"></a>
 <br>
-# <i class="fa-solid fa-school"></i> Teaching 
+
+# <i class="fa-solid fa-school"></i> Teaching
 
 * [Engineering with Generative AI (WS 24/25) (Lecture at RPTU)](https://olat.vcrp.de/dmz/)
-* [Bridging the Gap - Language Models and Structured Knowledge in AI (SoSe 24)](https://mosi.uni-saarland.de/lectures/24_1_bridging_the_gap/) 
-* [Advanced Topics in Diffusion Modeling: From Theory to Implementation (WS 23/23)](https://mosi.uni-saarland.de/lectures/23_2_deep_diffusion/) 
-* [AI for the Social Good (SoSe 23)](https://mosi.uni-saarland.de/lectures/23_1_ai_for_the_social_good) 
-* [Deep Generative Diffusion Models (WS 22/23)](https://mosi.uni-saarland.de/lectures/22_2_deep_diffusion) 
-* [Deep Learning for Drug Discovery (SoSe 22)](https://mosi.uni-saarland.de/lectures/22_1_deep_learning_for_drug_discovery) 
-* [Concurrent Programming (SoSe 21)](https://mcms.cs.uni-saarland.de/np21/) 
-* [Exploring Graph Neural Networks (SoSe 21)](https://mosi.uni-saarland.de/lectures/21_1_exploring_graphneuralnetworks) 
+* [Bridging the Gap - Language Models and Structured Knowledge in AI (SoSe 24)](https://mosi.uni-saarland.de/lectures/24_1_bridging_the_gap/)
+* [Advanced Topics in Diffusion Modeling: From Theory to Implementation (WS 23/23)](https://mosi.uni-saarland.de/lectures/23_2_deep_diffusion/)
+* [AI for the Social Good (SoSe 23)](https://mosi.uni-saarland.de/lectures/23_1_ai_for_the_social_good)
+* [Deep Generative Diffusion Models (WS 22/23)](https://mosi.uni-saarland.de/lectures/22_2_deep_diffusion)
+* [Deep Learning for Drug Discovery (SoSe 22)](https://mosi.uni-saarland.de/lectures/22_1_deep_learning_for_drug_discovery)
+* [Concurrent Programming (SoSe 21)](https://mcms.cs.uni-saarland.de/np21/)
+* [Exploring Graph Neural Networks (SoSe 21)](https://mosi.uni-saarland.de/lectures/21_1_exploring_graphneuralnetworks)
 * [Statistics Lab (SoSe 20)](https://mosi.uni-saarland.de/lectures/20_1_statlab)
 * [Exploring Complex Network Dynamics (WS 19/20)](https://mosi.uni-saarland.de/lectures/19_2_complex_networks)
 * [Probabilistic Models and Data Analysis (SoSe 19)](https://mosi.uni-saarland.de/lectures/19_1_prob_mod)
@@ -116,32 +116,38 @@ I am also a member of the [Machine Learning & Global Health Network (MLGH)](http
 * [Probabilistic Models of Concurrency (WS 18/19)](https://dcms.cs.uni-saarland.de/conca_1819/)
 * Pattern and Speech Recognition
 
-<a id="blog"></a>
 <a id="cerfa"></a>
+<a id="talks"></a>
 <br>
-# <i class="fa-brands fa-medium"></i> Tutorials, Talks, and Opinion Pieces
+
+# <i class="fa-solid fa-microphone-lines"></i> Talks and Tutorials
+
+* Talk on *Rethinking Counterfactuals: Hidden Assumptions and Practical Pitfalls* as part of the [Saarbrücken Causality Workshop](https://sites.google.com/view/saarbrueckencausalityworkshop) ([updated slides](https://github.com/gerritgr/SB_causality_talk)).
+* Talk on *Rethinking Counterfactuals: Hidden Assumptions and Practical Pitfalls* as part of the [CREST'26 Workshop](https://sites.google.com/view/crest26) at FLoC 2026 ([slides](https://github.com/gerritgr/crest_2026)).
+* Invited talk on *Following the Dots: Predicting, Explaining, and Acting on Events in Space and Time* at [MLSM – Machine Learning for Smart Mobility](https://mlsm.man.dtu.dk/) at the _Technical University of Denmark (DTU)_ ([slides](https://github.com/gerritgr/dtu_talk_2026)).
+* Talk on *Learning Latent Structures in Complex Systems Through Prediction* as part of the *Scientific Machine Learning Workshop* at DFKI/RPTU ([slides](http://github.com/gerritgr/sciml2026)).
+* Talk on *Generative AI for Drug Discovery: Dreaming up New (Useful) Molecules* as part of the [CERFA 2024 Symposium: “Excuse me, there is Artificial Intelligence in my Soup”](https://cerfa.de/blog/2024/09/06/symposium-2024-excuse-me-there-is-artificial-intelligence-in-my-soup/) ([slides](https://github.com/gerritgr/cerfa_talk)).
+* Talk and tutorial on [Language Models and Structured Knowledge in AI](https://github.com/gerritgr/LLMSummerSchool) as part of the [Inria-DFKI European Summer School](https://idessai.eu/venue-2024/).
+* Talk on [Molecule Generation with Graph Neural Networks and Probabilistic Diffusion](https://scads.ai/education/summer-schools/summer-school-2024/dr-gerrit-grossmann/) as part of the [ScaDS.AI Summer School](https://scads.ai/education/summer-schools/summer-school-2024/) ([slides](https://github.com/gerritgr/diffusion_gnn_tutorial)).
+* Tutorial on [(Neural) Spatio-Temporal Models](https://github.com/gerritgr/spatio-temporal-lecture) as part of the *Collaborative Intelligence* lecture at RPTU.
+* I contributed to the [deep learning for computer-aided drug design tutorial](https://github.com/volkamerlab/teachopencadd/tree/master) (T033 - T038) series.
+
+<a id="blog"></a>
+<a id="writing"></a>
+<br>
+
+# <i class="fa-solid fa-newspaper"></i> Public Writing
 
 * ["Der Zukunft abgewandt"](https://jungle.world/artikel/2026/50/disko-ki-und-die-linke) [Turning Away from the Future]. Op-ed, _Jungle World_, Dec 10, 2026.
 * "KI müsste gerade die Linke beflügeln" [If anyone should be inspired by AI, it's the left]. Op-ed, _Die Welt_, Nov 16, 2026.
-* Talk on *Rethinking Counterfactuals: Hidden Assumptions and Practical Pitfalls* as part of the [Saarbrücken Causality Workshop](https://sites.google.com/view/saarbrueckencausalityworkshop) ([find updated slides here](https://github.com/gerritgr/SB_causality_talk)).
-* Talk on *Rethinking Counterfactuals: Hidden Assumptions and Practical Pitfalls* as part of the [CREST'26 Workshop](https://sites.google.com/view/crest26) at FLoC 2026 ([find the slides here](https://github.com/gerritgr/crest_2026)).
-* Invited talk on *Following the Dots: Predicting, Explaining, and Acting on Events in Space and Time* at [MLSM – Machine Learning for Smart Mobility](https://mlsm.man.dtu.dk/) group at _Technical University of Denmark_ (DTU) ([find the slides here](https://github.com/gerritgr/dtu_talk_2026)).
-* Talk on *Learning Latent Structures in Complex Systems Through Prediction* as part of the *Scientific Machine Learning Workshop* at DFKI/RPTU ([find the slides here](http://github.com/gerritgr/sciml2026)). 
-* Talk on *Generative AI for Drug Discovery: Dreaming up New (Useful) Molecules* as part of the [Society of Spanish Scientists in Germany (CERFA) 2024 Symposium: “Excuse me, there is Artificial Intelligence in my Soup”](https://cerfa.de/blog/2024/09/06/symposium-2024-excuse-me-there-is-artificial-intelligence-in-my-soup/) ([find the slides here](https://github.com/gerritgr/cerfa_talk))
-* Talk and tutorial on [Language Models and Structured Knowledge in AI](https://github.com/gerritgr/LLMSummerSchool) as part of the [Inria-DFKI European Summer School](https://idessai.eu/venue-2024/) 
-* Talk on [Molecule Generation with Graph Neural Networks and Probabilistic Diffusion](https://scads.ai/education/summer-schools/summer-school-2024/dr-gerrit-grossmann/) as part of the [ScaDS.AI Summer School](https://scads.ai/education/summer-schools/summer-school-2024/) ([find the slides here](https://github.com/gerritgr/diffusion_gnn_tutorial)). 
-* Tutorial on [(Neural) Spatio-Temporal Models](https://github.com/gerritgr/spatio-temporal-lecture) as part of the *Collaborative Intelligence* lecture at RPTU. 
-* [LLM4Science: Current Trends and Future Prospects of a New Paradigm](https://medium.com/@gerritgr/llm4science-current-trends-and-future-prospects-of-a-new-paradigm-e6b53c61df74) 
-* I contributed to the [deep learning for computer-aided drug design tutorial](https://github.com/volkamerlab/teachopencadd/tree/master) (T033 - T038) series.
-* [7 Reasons Not to Use ODEs for Epidemic Modeling](https://gerritgr.medium.com/7-reasons-not-to-use-odes-for-epidemic-modeling-bf451037a97f) 
-* [Der Nutzen von Corona-Modellen bleibt ungeklärt (The usefulness of corona models remains uncertain)](https://www.pressreader.com/germany/saarbruecker-zeitung/20220204/281883006743772), Saarbrücker Zeitung; Feb., 4th, 2022
-
+* [LLM4Science: Current Trends and Future Prospects of a New Paradigm](https://medium.com/@gerritgr/llm4science-current-trends-and-future-prospects-of-a-new-paradigm-e6b53c61df74).
+* [7 Reasons Not to Use ODEs for Epidemic Modeling](https://gerritgr.medium.com/7-reasons-not-to-use-odes-for-epidemic-modeling-bf451037a97f).
+* [Der Nutzen von Corona-Modellen bleibt ungeklärt (The usefulness of corona models remains uncertain)](https://www.pressreader.com/germany/saarbruecker-zeitung/20220204/281883006743772), _Saarbrücker Zeitung_, Feb 4, 2022.
 
 <a id="students"></a>
-<br>    
+<br>
+
 # <i class="fa-solid fa-building-columns"></i> (Co-)Supervised Students
-
-
 
 <div id="students-list">
     <div style="display: flex; margin-bottom: 10px;">
@@ -210,7 +216,7 @@ I am also a member of the [Machine Learning & Global Health Network (MLGH)](http
     </div>
     <div style="display: flex; margin-bottom: 10px;">
         <div style="min-width: 120px; font-weight: bold; align-items: center;"><br>2023</div>
-        <div><em>Learning the Function of Neural Networks in Deep Weight Spaces</em><br>Janine Lohse<br>Research Immersion Lab </div>
+        <div><em>Learning the Function of Neural Networks in Deep Weight Spaces</em><br>Janine Lohse<br>Research Immersion Lab</div>
     </div>
     <div style="display: flex; margin-bottom: 10px;">
         <div style="min-width: 120px; font-weight: bold; align-items: center;"><br>2023</div>
@@ -230,7 +236,7 @@ I am also a member of the [Machine Learning & Global Health Network (MLGH)](http
     </div>
     <div style="display: flex; margin-bottom: 10px;">
         <div style="min-width: 120px; font-weight: bold; align-items: center;"><br>2020</div>
-        <div><em>Learning Vaccine Allocation Strategies to Control Epidemic Outbreaks on Networks</em><br>Jonas Klesen<br> Research Immersion Lab</div>
+        <div><em>Learning Vaccine Allocation Strategies to Control Epidemic Outbreaks on Networks</em><br>Jonas Klesen<br>Research Immersion Lab</div>
     </div>
 </div>
 
