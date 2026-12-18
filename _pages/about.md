@@ -360,6 +360,20 @@ I am also a member of the [Machine Learning & Global Health Network (MLGH)](http
 
 <div style="max-width: 100%;">
 
+  <!-- Alignment -->
+  <div style="display: flex; justify-content: space-between; align-items: stretch; margin-bottom: 20px;">
+    <div style="display: flex; align-items: stretch;">
+      <img src="assets/img/publication_preview/alignment.jpg" alt="Alignment" style="width: 100px; height: 100px; margin-right: 20px;">
+      <div style="flex-grow: 1; display: flex; flex-direction: column; justify-content: space-between;">
+        <p style="margin: 0;"><strong>AI Alignment Is Neither Solvable nor Sufficient</strong></p>
+        <p style="margin: 0;">G. Großmann</p>
+        <p style="margin: 0;">Accepted at ICLR, 2027</p>
+         <p style="margin: 0;"><a href="https://arxiv.org/abs/2611.13167"><i class="fa-regular fa-file-pdf"></i>PDF</a> </p> 
+      </div>
+    </div>
+    <!-- <div style="color: lightgray; align-self: flex-start; margin-left: 10px; white-space: nowrap; font-size: 200%;">2027</div> -->
+  </div>
+
   <!-- BioDisco -->
   <div style="display: flex; justify-content: space-between; align-items: stretch; margin-bottom: 20px;">
     <div style="display: flex; align-items: stretch;">
@@ -521,15 +535,15 @@ I am also a member of the [Machine Learning & Global Health Network (MLGH)](http
   <!-- Alignment -->
   <div style="display: flex; justify-content: space-between; align-items: stretch; margin-bottom: 20px;">
     <div style="display: flex; align-items: stretch;">
-      <img src="assets/img/publication_preview/alignment.jpg" alt="orca" style="width: 100px; height: 100px; margin-right: 20px;">
+      <img src="assets/img/publication_preview/alignment.jpg" alt="Alignment" style="width: 100px; height: 100px; margin-right: 20px;">
       <div style="flex-grow: 1; display: flex; flex-direction: column; justify-content: space-between;">
         <p style="margin: 0;"><strong>AI Alignment Is Neither Solvable nor Sufficient</strong></p>
         <p style="margin: 0;">G. Großmann</p>
-        <p style="margin: 0;">Preprint, 2026</p>
+        <p style="margin: 0;">Accepted at ICLR, 2027</p>
          <p style="margin: 0;"><a href="https://arxiv.org/abs/2611.13167"><i class="fa-regular fa-file-pdf"></i>PDF</a> </p> 
       </div>
     </div>
-    <!-- <div style="color: lightgray; align-self: flex-start; margin-left: 10px; white-space: nowrap; font-size: 200%;">2026</div> -->
+    <!-- <div style="color: lightgray; align-self: flex-start; margin-left: 10px; white-space: nowrap; font-size: 200%;">2027</div> -->
   </div> 
   
 
